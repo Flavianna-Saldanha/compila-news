@@ -23,5 +23,7 @@ O código da aplicação fica em `/app`, seguindo as convenções do App Router 
 npm install   	# instalar dependências
 npm run dev			# iniciar o servidor de desenvolvimento
 npm run build		# gerar a build de produção
+npm run lint		# verificar o código com ESLint
+npm run format		# formatar os arquivos com Prettier
 npm start				# iniciar a aplicação após a buil
 ```

@@ -8,7 +8,9 @@ export const metadata: Metadata = {
     "Estamos neste exato momento criando o Compila News, um lugar na internet para quem trabalha com tecnologia e precisa consumir conteúdos com valor concreto",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="pt-BR">
       <body>{children}</body>

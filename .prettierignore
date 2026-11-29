@@ -1,0 +1,7 @@
+.agents/
+.claude/
+.next/
+build/
+node_modules/
+next-env.d.ts
+out/
