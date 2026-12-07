@@ -12,7 +12,7 @@ describe("production routes", () => {
     const html = await response.text();
 
     expect(response.status).toBe(200);
-    expect(html).toContain('<h1 id="construction-title">Em Construção</h1>');
+    expect(html).toContain('<h1 id="construction-title">Em Breve</h1>');
   }, 30_000);
 
   it("returns HTTP 404 for an unknown route", async () => {
