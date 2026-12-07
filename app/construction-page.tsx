@@ -13,7 +13,7 @@ export function ConstructionPage({ commitCount }: ConstructionPageProps) {
         aria-labelledby="construction-title"
       >
         <p className="eyebrow">Compila News</p>
-        <h1 id="construction-title">Em construção</h1>
+        <h1 id="construction-title">Em Breve</h1>
         <p className="description">
           Estamos neste exato momento criando o Compila News, um lugar na
           internet para quem trabalha com tecnologia e precisa consumir
